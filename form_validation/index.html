@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Form Validation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="form-layout">
+      <section class="form-card">
+        <p class="mini-label">Mini Project</p>
+        <h1>Simple Form Validation</h1>
+        <p class="helper-text">
+          Submit the form and show an error if any field is empty.
+        </p>
+
+        <form id="validationForm" class="validation-form">
+          <div class="field-group">
+            <label for="nameInput">Name</label>
+            <input
+              id="nameInput"
+              name="name"
+              type="text"
+              placeholder="Enter your name"
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="emailInput">Email</label>
+            <input
+              id="emailInput"
+              name="email"
+              type="email"
+              placeholder="Enter your email"
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="passwordInput">Password</label>
+            <input
+              id="passwordInput"
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+            />
+          </div>
+
+          <p id="formMessage" class="form-message">
+            Please fill in all fields before submitting.
+          </p>
+
+          <button id="submitButton" class="submit-button" type="submit">
+            Submit Form
+          </button>
+        </form>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

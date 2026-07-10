@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Quiz App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="quiz-layout">
+      <section class="quiz-card">
+        <p class="quiz-label">Mini Project</p>
+        <h1>Simple Quiz App</h1>
+        <p class="quiz-subtitle">Choose the correct answer below.</p>
+
+        <div class="question-block">
+          <h2 id="questionText">Which language is used to manipulate the DOM?</h2>
+          <div class="answers-grid" id="answerButtons">
+            <button id="answerOne" class="answer-button" type="button">HTML</button>
+            <button id="answerTwo" class="answer-button" type="button">CSS</button>
+            <button id="answerThree" class="answer-button" type="button">
+              JavaScript
+            </button>
+            <button id="answerFour" class="answer-button" type="button">SQL</button>
+          </div>
+        </div>
+
+        <p id="resultMessage" class="result-message">
+          Your result will appear here.
+        </p>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

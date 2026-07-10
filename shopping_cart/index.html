@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart Quantity App</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="cart-layout">
+      <section class="product-card">
+        <p class="cart-label">Mini Project</p>
+        <h1>Shopping Cart Quantity App</h1>
+        <div class="product-details">
+          <div>
+            <p class="detail-title">Product Name</p>
+            <h2 id="productName">Wireless Headphones</h2>
+          </div>
+          <div>
+            <p class="detail-title">Unit Price</p>
+            <p id="productPrice" class="detail-value">$25.00</p>
+          </div>
+        </div>
+
+        <div class="quantity-panel">
+          <p class="detail-title">Quantity</p>
+          <div class="quantity-controls">
+            <button id="decreaseQuantityButton" class="qty-button" type="button">
+              -
+            </button>
+            <span id="quantityValue" class="quantity-value">1</span>
+            <button id="increaseQuantityButton" class="qty-button" type="button">
+              +
+            </button>
+          </div>
+        </div>
+
+        <div class="total-panel">
+          <span>Total Price</span>
+          <strong id="totalPrice">$25.00</strong>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

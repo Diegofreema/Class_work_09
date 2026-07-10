@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion FAQ</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="faq-layout">
+      <section class="faq-card">
+        <p class="tag">Mini Project</p>
+        <h1>Accordion FAQ</h1>
+        <p class="lead">Click each question to show or hide its answer.</p>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item">
+            <button id="questionOne" class="faq-question" type="button">
+              What is DOM manipulation?
+            </button>
+            <p id="answerOne" class="faq-answer">
+              DOM manipulation means using JavaScript to select and change parts
+              of a webpage.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <button id="questionTwo" class="faq-question" type="button">
+              Why do we use event listeners?
+            </button>
+            <p id="answerTwo" class="faq-answer">
+              Event listeners help the page respond when a user clicks, types, or
+              interacts with an element.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <button id="questionThree" class="faq-question" type="button">
+              What should happen in this project?
+            </button>
+            <p id="answerThree" class="faq-answer">
+              Each answer should appear or disappear when its question is clicked.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

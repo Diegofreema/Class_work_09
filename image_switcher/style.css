@@ -1,0 +1,103 @@
+:root {
+  --bg: #f5f3ff;
+  --card: #ffffff;
+  --text: #2e1065;
+  --muted: #6b7280;
+  --primary: #7c3aed;
+  --secondary: #ddd6fe;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top right, rgba(124, 58, 237, 0.16), transparent 26%),
+    linear-gradient(180deg, #f5f3ff, #ede9fe);
+}
+
+.gallery-layout {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.gallery-card {
+  width: min(100%, 760px);
+  background: var(--card);
+  border-radius: 28px;
+  padding: 28px;
+  box-shadow: 0 24px 60px rgba(76, 29, 149, 0.12);
+}
+
+.project-label {
+  margin: 0 0 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--primary);
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 2.8rem);
+}
+
+.gallery-text {
+  margin: 12px 0 24px;
+  color: var(--muted);
+}
+
+.image-frame {
+  margin: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #ede9fe;
+}
+
+.image-frame img {
+  display: block;
+  width: 100%;
+  height: min(56vw, 420px);
+  object-fit: cover;
+}
+
+.image-frame figcaption {
+  padding: 14px 18px;
+  color: var(--muted);
+  background: #ffffff;
+}
+
+.gallery-controls {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-button {
+  border: none;
+  border-radius: 999px;
+  padding: 14px 22px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.secondary {
+  background: var(--secondary);
+  color: var(--text);
+}

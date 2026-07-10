@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="todo-layout">
+      <section class="todo-card">
+        <div class="todo-header">
+          <p class="todo-label">Mini Project</p>
+          <h1>Todo List</h1>
+          <p class="todo-text">
+            Add tasks to the list and optionally remove them later.
+          </p>
+        </div>
+
+        <div class="todo-input-row">
+          <input
+            id="taskInput"
+            class="task-input"
+            type="text"
+            placeholder="Enter a task"
+          />
+          <button id="addTaskButton" class="add-task-button" type="button">
+            Add Task
+          </button>
+        </div>
+
+        <ul id="taskList" class="task-list">
+          <li class="task-item">
+            <span>Study DOM manipulation</span>
+            <button class="delete-task-button" type="button">Delete</button>
+          </li>
+          <li class="task-item">
+            <span>Practice JavaScript events</span>
+            <button class="delete-task-button" type="button">Delete</button>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

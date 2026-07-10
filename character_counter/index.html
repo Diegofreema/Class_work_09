@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character Counter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="counter-card">
+        <p class="section-label">Mini Project</p>
+        <h1>Character Counter</h1>
+        <p class="intro-text">
+          Type inside the box below and display the number of characters entered.
+        </p>
+        <label class="input-label" for="messageInput">Your Text</label>
+        <textarea
+          id="messageInput"
+          class="message-box"
+          placeholder="Start typing here..."
+          rows="8"
+        ></textarea>
+        <div class="counter-footer">
+          <span>Characters typed</span>
+          <strong id="characterCount">0</strong>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

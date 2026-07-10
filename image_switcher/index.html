@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Switcher</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="gallery-layout">
+      <section class="gallery-card">
+        <div class="gallery-copy">
+          <p class="project-label">Mini Project</p>
+          <h1>Image Switcher</h1>
+          <p class="gallery-text">
+            Use the buttons to move through your image list.
+          </p>
+        </div>
+
+        <figure class="image-frame">
+          <img
+            id="galleryImage"
+            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+            alt="Landscape placeholder"
+          />
+          <figcaption id="imageCaption">Current image preview</figcaption>
+        </figure>
+
+        <div class="gallery-controls">
+          <button id="previousButton" class="gallery-button secondary" type="button">
+            Previous
+          </button>
+          <button id="nextButton" class="gallery-button primary" type="button">
+            Next
+          </button>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
